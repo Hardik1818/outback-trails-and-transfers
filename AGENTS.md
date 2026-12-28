@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website architecture
+- Use the platform TanStack Start, React, Vite, TypeScript and Tailwind stack with file-based routes; this is the supported deployable framework.
+- Keep business content in src/config/business.ts and shared presentation in src/components/site; centralization makes real business details easy to replace.
+- Keep form schemas and mock submission in client-safe utility modules; this website intentionally has no live submission or external service integration.
